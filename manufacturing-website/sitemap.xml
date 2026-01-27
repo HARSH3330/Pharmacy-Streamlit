@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="https://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <url>
+    <loc>https://yourdomain.com/</loc>
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://yourdomain.com/about.html</loc>
+  </url>
+
+  <url>
+    <loc>https://yourdomain.com/products.html</loc>
+  </url>
+
+  <url>
+    <loc>https://yourdomain.com/tpe.html</loc>
+  </url>
+
+  <url>
+    <loc>https://yourdomain.com/tpv.html</loc>
+  </url>
+
+  <url>
+    <loc>https://yourdomain.com/tpr.html</loc>
+  </url>
+
+  <url>
+    <loc>https://yourdomain.com/tpo.html</loc>
+  </url>
+
+  <url>
+    <loc>https://yourdomain.com/industries.html</loc>
+  </url>
+
+  <url>
+    <loc>https://yourdomain.com/rnd.html</loc>
+  </url>
+
+  <url>
+    <loc>https://yourdomain.com/sustainability.html</loc>
+  </url>
+
+  <url>
+    <loc>https://yourdomain.com/blog.html</loc>
+  </url>
+
+  <url>
+    <loc>https://yourdomain.com/contact.html</loc>
+  </url>
+
+</urlset>
